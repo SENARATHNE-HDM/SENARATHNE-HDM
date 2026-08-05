@@ -108,13 +108,6 @@
   <img src="https://streak-stats.demolab.com?user=SENARATHNE-HDM&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SENARATHNE-HDM&theme=tokyonight&no-frame=true&margin-w=15"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SENARATHNE-HDM&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
 ---
 
 <p align="center">
