@@ -1,68 +1,121 @@
 <h1 align="center">Hi 👋, I'm Dewmie Senarathne</h1>
-<h3 align="center">Network Engineering Undergrad | Exploring Cloud, DevOps & Automation</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=senarathne-hdm&label=Profile%20views&color=0e75b6&style=flat" alt="senarathne-hdm" /> </p>
-
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
-
-
-Hi 👋 I'm Dewmie Senarathne
-
-Final-Year Computer Systems & Network Engineering Undergraduate at SLIIT
-
-💻 Passionate about DevOps, Cloud Engineering, Linux, and Automation.
-
-🚀 Building projects with:
-
-• AWS
-• Terraform
-• Docker
-• Kubernetes
-• GitHub Actions
-• Prometheus
-• Grafana
-
-🌱 Currently learning
-
-• Advanced Kubernetes
-• AWS Cloud Services
-• CI/CD Best Practices
-• Infrastructure Automation
-
-📫 Reach me
-
-Email:
-d.senarathne06@gmail.com
-
-LinkedIn:
-linkedin.com/in/dewmie-senarathne-12809a201
-
-Medium:
-medium.com/@dewsjgh
----
-<h3 align="left">Get in Touch 🌐:</h3>
-<p align="center">
- <a href="mailto:d.senarathne06@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" alt="Gmail"/></a>
-	<a href="https://github.com/SENARATHNE-HDM"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/dewmie-senarathne/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
-        
----
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> </p>
-
----
- ⚙️ &nbsp;GitHub Analytics
+<h3 align="center">Final-Year Computer Systems & Network Engineering Undergraduate at SLIIT</h3>
 
 <p align="center">
-  <a href="https://github.com/">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=senarathne-hdm&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  </a>
-  <a href="https://github.com/senarathne-hdm">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=senarathne-hdm&layout=compact&langs_count=8&theme=algolia"/>
-  </a>
+💻 Passionate about <strong>DevOps, Cloud Engineering, Linux, Infrastructure as Code, and Automation.</strong>
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Final-Year Computer Systems & Network Engineering Undergraduate at SLIIT
+- 💼 Former Network Engineer Intern
+- ☁️ Passionate about DevOps, Cloud Infrastructure, Linux, and Automation
+- ⚡ Building cloud-native infrastructure and automation projects
+- 🌱 Continuously learning modern DevOps tools and best practices
+
+---
+
+## 🚀 Tech Stack
+
+### ☁️ Cloud & Infrastructure
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45"/>
+<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45"/>
+<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45"/>
+</p>
+
+### ⚙️ DevOps & Automation
+<p>
+<img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45"/>
+</p>
+
+### 📊 Monitoring & Observability
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="45"/>
+<img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" width="45"/>
+</p>
+
+### 🤖 Embedded & IoT
+<p>
+<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45"/>
+</p>
+
+---
+
+## 🚀 Currently Building
+
+- ☁️ AWS Infrastructure with Terraform
+- 🐳 Dockerized Applications
+- ☸️ Kubernetes Deployments
+- ⚙️ CI/CD Pipelines with GitHub Actions
+- 📈 Infrastructure Monitoring using Prometheus & Grafana
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Kubernetes
+- AWS Cloud Services
+- CI/CD Best Practices
+- Infrastructure Automation
+- Site Reliability Engineering (SRE) Concepts
+
+---
+
+## 📂 Featured Projects
+
+- 🤖 Embedded Edge AI & IoT Restaurant Automation Platform
+- 📊 Cloud Monitoring Stack with AWS, Terraform, Prometheus & Grafana
+- 🚀 AWS Infrastructure Deployment using Terraform & GitHub Actions
+- 🔒 Secure Multi-Tier AWS Networking Architecture
+
+---
+
+## 🌐 Connect with Me
+
+<p align="center">
+<a href="mailto:d.senarathne06@gmail.com">
+<img src="https://img.icons8.com/bubbles/50/000000/gmail.png"/>
+</a>
+
+<a href="https://www.linkedin.com/in/dewmie-senarathne-12809a201">
+<img src="https://img.icons8.com/bubbles/50/000000/linkedin.png"/>
+</a>
+
+<a href="https://github.com/SENARATHNE-HDM">
+<img src="https://img.icons8.com/bubbles/50/000000/github.png"/>
+</a>
+
+<a href="https://medium.com/@dewsjgh">
+<img src="https://img.icons8.com/bubbles/50/000000/medium-new.png"/>
+</a>
+</p>
+
+---
+
+## ⚙️ GitHub Analytics
+
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=SENARATHNE-HDM&show_icons=true&theme=tokyonight&count_private=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SENARATHNE-HDM&layout=compact&theme=tokyonight"/>
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=senarathne-hdm&theme=dark&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SENARATHNE-HDM&theme=tokyonight"/>
+</p>
 
+---
 
+<p align="center">
+<i>"Automating today for a more reliable tomorrow."</i> 🚀
+</p>
