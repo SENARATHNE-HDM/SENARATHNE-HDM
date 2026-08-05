@@ -105,15 +105,16 @@
 ## ⚙️ GitHub Analytics
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SENARATHNE-HDM&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true"/>
-
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SENARATHNE-HDM&layout=compact&theme=tokyonight"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=SENARATHNE-HDM&theme=tokyonight&hide_border=true"/>
 </p>
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SENARATHNE-HDM&theme=tokyonight&no-frame=true&margin-w=15"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SENARATHNE-HDM&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 ---
 
 <p align="center">
