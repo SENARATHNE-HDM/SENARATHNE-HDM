@@ -6,15 +6,39 @@
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 
-- 🌱 I’m currently learning **Docker, GitHub Actions, AWS Basics**
+Hi 👋 I'm Dewmie Senarathne
 
-- 👨‍💻 All of my projects are available at [https://github.com/SENARATHNE-HDM](https://github.com/SENARATHNE-HDM)
+Final-Year Computer Systems & Network Engineering Undergraduate at SLIIT
 
-- 💬 Ask me about **Linux, Docker, Networking Basics**
+💻 Passionate about DevOps, Cloud Engineering, Linux, and Automation.
 
-- 📫 How to reach me **d.senarathne06@gmail.com**
+🚀 Building projects with:
 
-- ⚡ Fun fact **I Google everything 😁**
+• AWS
+• Terraform
+• Docker
+• Kubernetes
+• GitHub Actions
+• Prometheus
+• Grafana
+
+🌱 Currently learning
+
+• Advanced Kubernetes
+• AWS Cloud Services
+• CI/CD Best Practices
+• Infrastructure Automation
+
+📫 Reach me
+
+Email:
+d.senarathne06@gmail.com
+
+LinkedIn:
+linkedin.com/in/dewmie-senarathne-12809a201
+
+Medium:
+medium.com/@dewsjgh
 ---
 <h3 align="left">Get in Touch 🌐:</h3>
 <p align="center">
